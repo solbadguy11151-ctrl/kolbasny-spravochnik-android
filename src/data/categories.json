@@ -1,0 +1,72 @@
+[
+  {
+    "id": "1_sosiski_sardelki",
+    "title": "Сосиски и сардельки",
+    "icon": "🌭",
+    "description": "Нежные эмульгированные колбаски, сосиски, сардельки",
+    "recipes_count": 0
+  },
+  {
+    "id": "2_varenye_kolbasy",
+    "title": "Вареные колбасы",
+    "icon": "🥖",
+    "description": "Докторская, Любительская, Телячья, Мортаделла, мясной хлеб",
+    "recipes_count": 0
+  },
+  {
+    "id": "3_vetchiny_rulety",
+    "title": "Ветчины и рулеты",
+    "icon": "🥓",
+    "description": "Ветчина в ветчиннице, рубленая, цельномышечная, рулеты",
+    "recipes_count": 0
+  },
+  {
+    "id": "4_servelaty_kopchenye",
+    "title": "Сервелаты и копченые колбасы",
+    "icon": "🥩",
+    "description": "Краковская, Сервелат Финский/Московский, Одесская, охотничьи",
+    "recipes_count": 0
+  },
+  {
+    "id": "5_syrovyalenye_salyami",
+    "title": "Сыровяленые колбасы и салями",
+    "icon": "🌿",
+    "description": "Корсика, Милано, Фелино, Фуэт, Чоризо, салями с благородной плесенью",
+    "recipes_count": 0
+  },
+  {
+    "id": "6_celnomyshechnye_delikatesy",
+    "title": "Цельномышечные деликатесы",
+    "icon": "🍖",
+    "description": "Балык, карбонад, брезаола, панчетта, корейка, хамон, бастурма",
+    "recipes_count": 0
+  },
+  {
+    "id": "7_sneki_dzherki",
+    "title": "Снеки, джерки, пивчики",
+    "icon": "🍺",
+    "description": "Сушеные колбаски к пиву, мясные чипсы, билтонг",
+    "recipes_count": 0
+  },
+  {
+    "id": "8_pashtety_konservaciya",
+    "title": "Паштеты и консервация",
+    "icon": "🥪",
+    "description": "Печеночные паштеты, зельцы, сальтисоны, тушенка, автоклав",
+    "recipes_count": 0
+  },
+  {
+    "id": "9_gril_zharka",
+    "title": "Колбаски для жарки и гриля",
+    "icon": "🔥",
+    "description": "Купаты, чевапчичи, улитки, шашлычные колбаски",
+    "recipes_count": 0
+  },
+  {
+    "id": "10_ryba",
+    "title": "Рыба",
+    "icon": "🐟",
+    "description": "Рецепты из рыбы",
+    "recipes_count": 0
+  }
+]

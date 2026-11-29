@@ -1,0 +1,9 @@
+Колбасный справочник — исходники Android-клиента.
+
+В репозитории есть части шаблона Capacitor Android.
+Source: https://github.com/ionic-team/capacitor/tree/8.6.3
+License: MIT. См. LICENSE-CAPACITOR.
+
+В репозитории есть Gradle Wrapper.
+Source: https://github.com/gradle/gradle/tree/v8.14.3
+License: Apache-2.0. Сведения о сторонних компонентах доступны в META-INF внутри gradle-wrapper.jar.
